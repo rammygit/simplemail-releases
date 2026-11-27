@@ -6,6 +6,8 @@ A fast, native macOS email client for Gmail, Outlook, and any IMAP/SMTP server.
 
 **[Download the latest version](https://github.com/rammygit/simplemail-releases/releases/latest)**
 
+What's new in each version: [RELEASE_NOTES.md](RELEASE_NOTES.md)
+
 - Requires a Mac with Apple Silicon (M1 or newer) and macOS 11 or later.
 - Builds are signed with a Developer ID and notarized by Apple, so they open without any security warning.
 

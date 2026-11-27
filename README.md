@@ -1,2 +1,24 @@
-# simplemail-releases
-Signed and notarized SimpleMail builds for macOS (Apple Silicon). Download the latest DMG from Releases.
+# SimpleMail
+
+A fast, native macOS email client for Gmail, Outlook, and any IMAP/SMTP server.
+
+## Download
+
+**[Download the latest version](https://github.com/rammygit/simplemail-releases/releases/latest)**
+
+- Requires a Mac with Apple Silicon (M1 or newer) and macOS 11 or later.
+- Builds are signed with a Developer ID and notarized by Apple, so they open without any security warning.
+
+## Install
+
+1. Download `SimpleMail-<version>-arm64.dmg` from the latest release.
+2. Open it and drag **SimpleMail** onto **Applications**.
+3. Open SimpleMail and add your account in Settings (⌘,).
+
+## Privacy
+
+- Your password or sign-in token is stored only in the macOS Keychain.
+- Mail is cached only on your Mac.
+- Remote images are never loaded, so tracking pixels don't work. Tracking links are cleaned.
+
+This repository contains only release builds.

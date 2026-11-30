@@ -1,10 +1,12 @@
-# SimpleMail
+# MailEase
+
+*Formerly SimpleMail.*
 
 A fast, native macOS email client for Gmail and any IMAP/SMTP server. Outlook support is coming soon.
 
 ## Download
 
-**[Download the latest version](https://github.com/rammygit/simplemail-releases/releases/latest)**
+**[Download the latest version](https://github.com/rammygit/mailease-releases/releases/latest)**
 
 What's new in each version: [RELEASE_NOTES.md](RELEASE_NOTES.md)
 
@@ -13,9 +15,9 @@ What's new in each version: [RELEASE_NOTES.md](RELEASE_NOTES.md)
 
 ## Install
 
-1. Download `SimpleMail-<version>-arm64.dmg` from the latest release.
-2. Open it and drag **SimpleMail** onto **Applications**.
-3. Open SimpleMail and add your account in Settings (⌘,).
+1. Download `MailEase-<version>-arm64.dmg` from the latest release.
+2. Open it and drag **MailEase** onto **Applications**.
+3. Open MailEase and add your account in Settings (⌘,).
 
 ## Privacy
 

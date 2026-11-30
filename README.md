@@ -1,6 +1,6 @@
 # SimpleMail
 
-A fast, native macOS email client for Gmail, Outlook, and any IMAP/SMTP server.
+A fast, native macOS email client for Gmail and any IMAP/SMTP server. Outlook support is coming soon.
 
 ## Download
 

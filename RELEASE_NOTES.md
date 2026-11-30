@@ -6,6 +6,32 @@ Downloads: [github.com/rammygit/simplemail-releases/releases](https://github.com
 
 ---
 
+## 0.2.0 · 2026-11-29
+
+Signed with a Developer ID and notarized by Apple.
+
+### New
+- **Storage settings.** Settings (⌘,) now has two tabs, **Account** and **Storage**. Storage shows how much space SimpleMail uses (downloaded messages, the message list, and the total on disk), and lets you decide how much it keeps:
+  - **Remove Downloaded Messages…** frees the space in one click. Your mail stays on the server, and messages download again when you open them.
+  - **Remove downloaded messages not opened for [N] days**: off by default (keep forever), or any number of days you choose.
+  - **Maximum size**: 500 MB to 10 GB, or No limit. When it's full, the messages you opened longest ago are removed first.
+  - Messages over 15 MB aren't kept on disk; they download again each time you open them.
+
+### Improved
+- **Faster message opening.** Messages you've opened before now appear almost instantly (about 25 ms, down from 120 ms on average and over 400 ms at worst).
+- **Faster launch.** SimpleMail shows your mail in under 0.3 seconds after you open it.
+- **Smoother with large mailboxes.** Reading, deleting, archiving, and new mail update just the rows that changed, so the list stays smooth even with 20,000 messages, and SimpleMail does less work while it waits for new mail.
+
+### Fixes
+- If the server refuses a delete, archive, or junk (or you're offline), the message now comes back in the list with an error, instead of staying hidden.
+
+### Privacy and security
+- A malicious or broken mail server can no longer crash SimpleMail with a specially crafted response.
+- Stricter checks on email addresses in account settings.
+
+### Notes
+- **The new 2 GB limit on downloaded messages applies right away.** If more than 2 GB of opened messages are stored, the ones you opened longest ago are removed (down to 1.8 GB) after SimpleMail first syncs. They download again if you open them. To keep everything, choose **No limit** in Settings › Storage.
+
 ## 0.1.2 · 2026-11-27
 
 Signed with a Developer ID and notarized by Apple.
